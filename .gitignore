@@ -1,0 +1,7 @@
+# Build artifacts
+*.o
+runic
+Runic.zip
+
+# macOS
+.DS_Store
